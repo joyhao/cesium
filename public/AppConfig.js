@@ -1,8 +1,7 @@
 window.AppConfig = {
   token: "7b56707d6a4618fb1835e58163ba2e10",
   tilesetUrls: [
-    "http://localhost:9528/static/zibobeizuoyequ-ground/tileset.json",
-    "http://localhost:9528/static/zibobeizuoyequ-manual/tileset.json",
+   
   ],
   cameraView: {
     heading: 178.1,
